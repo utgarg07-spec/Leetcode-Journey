@@ -11,11 +11,6 @@
  */
 class Solution {
 public:
-int max(int a, int b){
-    if(a==b) return a;
-    if(a>b) return a;
-    return b;
-}
     int maxDepth(TreeNode* root) {
         if(root==NULL) return 0;
         int l=maxDepth(root->left);
