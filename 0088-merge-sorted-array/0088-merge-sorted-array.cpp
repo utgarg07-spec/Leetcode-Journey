@@ -7,17 +7,26 @@ public:
         }
         if(n==0) return;
         int i=m-1;
-        while(i<m+n){
-            if(nums1[i]==0) break;
-            i++;
+        int j=n-1;
+        int k=m+n-1;
+        while(i>=0&&j>=0){
+            if(nums1[i]>=nums2[j]){
+                nums1[k]=nums1[i];
+                k--;
+                i--;
+            }
+            else if(nums1[i]<nums2[j]){
+                nums1[k]=nums2[j];
+                k--;
+                j--;
+            }
         }
-        int j=0;
-        while(j<n&&i<m+n){
-            nums1[i]=nums2[j];
-            j++;
-            i++;
-        }
-        sort(nums1.begin(),nums1.end());
+        while(j>=0){
+                nums1[k]=nums2[j];
+                j--;
+                k--;
+            }
+
         return;
     }
 };
