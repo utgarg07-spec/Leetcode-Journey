@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/utgarg07-spec/Leetcode-Journey/tree/master/0015-3sum) |
 | [0053-maximum-subarray](https://github.com/utgarg07-spec/Leetcode-Journey/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/utgarg07-spec/Leetcode-Journey/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/utgarg07-spec/Leetcode-Journey/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/utgarg07-spec/Leetcode-Journey/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/utgarg07-spec/Leetcode-Journey/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0118-pascals-triangle](https://github.com/utgarg07-spec/Leetcode-Journey/tree/master/0118-pascals-triangle) |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/utgarg07-spec/Leetcode-Journey/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/utgarg07-spec/Leetcode-Journey/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/utgarg07-spec/Leetcode-Journey/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/utgarg07-spec/Leetcode-Journey/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/utgarg07-spec/Leetcode-Journey/tree/master/0283-move-zeroes) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/utgarg07-spec/Leetcode-Journey/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -220,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/utgarg07-spec/Leetcode-Journey/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/utgarg07-spec/Leetcode-Journey/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/utgarg07-spec/Leetcode-Journey/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/utgarg07-spec/Leetcode-Journey/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/utgarg07-spec/Leetcode-Journey/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/utgarg07-spec/Leetcode-Journey/tree/master/0268-missing-number) |
